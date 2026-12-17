@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "NG-TRF: compact transformer with hashed character n-gram embeddings for web attack detection"
+authors:
+  - family-names: Fayzieva
+    given-names: Dilsora
+    orcid: "https://orcid.org/0009-0002-0506-2596"
+version: 1.0.0
+date-released: 2026-12-11
+license: MIT
